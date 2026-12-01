@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Retrieval Prompt"
+  short_description: "Build rigorous prompts for GPT Deep Research"
+  default_prompt: "Use $build-evidence-retrieval-prompt to turn this research direction into a complete GPT Deep Research prompt."
